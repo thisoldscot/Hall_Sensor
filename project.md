@@ -7,7 +7,7 @@ status: prototype                # complete | in_progress | prototype | archived
 brand: thisoldscot
 summary: "A Hall effect sensor breakout board with analog output. The sensor detects the magnetic field in its vicinity — from a magnet, a current-carrying conductor, or another source — and outputs a voltage…"                      # one-line excerpt for cards + meta description
 
-github: https://github.com/thisoldscot/Hall-Sensor
+github: https://github.com/thisoldscot/Hall_Sensor
 
 # Filled in automatically by the publisher after the first website push.
 website:
